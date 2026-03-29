@@ -37,3 +37,12 @@ If the server starts successfully, you'll see the following output:
 2024-12-04 14:32:45.682 [main] INFO  Application - Responding at http://0.0.0.0:8080
 ```
 
+
+## Learning Notes
+### Content Negotiation & Serialization
+**Branch:** content-negotiation-and-serialization
+
+### Overview
+**Content Negotiation** and **Serialization** are needed to **transform a Kotlin data class** into a **universal text-based format** suitable for HTTP interactions. The most commonly used format is **JSON (JavaScript Object Notation)** because it is text-based, lightweight, language-agnostic, and human-readable.
+### Issues/Observations 
+Add the serialization dependencies in plugin scope in the build.gradle.

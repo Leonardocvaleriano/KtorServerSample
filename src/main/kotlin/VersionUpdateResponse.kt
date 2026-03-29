@@ -1,3 +1,6 @@
 package com.example
-
-data class Version()
+import kotlinx.serialization.*
+@Serializable
+data class VersionUpdateResponse(
+    val isUpdateRequired:Boolean,
+)
