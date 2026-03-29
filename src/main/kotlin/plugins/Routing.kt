@@ -26,5 +26,9 @@ fun Application.configureRouting() {
                 """.trimIndent()
             )
         }
+
+        get() {
+
+        }
     }
 }
